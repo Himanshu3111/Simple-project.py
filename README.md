@@ -20,7 +20,7 @@ A collection of small and useful Python programs for daily tasks. These projects
 | 6 | ✅ To-Do List | Helps you manage your tasks | `To-do list.py` |
 | 7 | 📏 Unit Converter | Changes values from one unit to another | `Unit_Convertion.py` |
 | 8 | 🔤 Word Counter | Counts words in a text | `Word_Counter.py` |
-
+| 9 | 📃 Attendance Tracker | Record Your Attendance | `Attendance_Tracker.py` |
 ---
 
 ## 🚀 How to Run
