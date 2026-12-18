@@ -21,6 +21,7 @@ A collection of small and useful Python programs for daily tasks. These projects
 | 7 | 📏 Unit Converter | Changes values from one unit to another | `Unit_Convertion.py` |
 | 8 | 🔤 Word Counter | Counts words in a text | `Word_Counter.py` |
 | 9 | 📃 Attendance Tracker | Record Your Attendance | `Attendance_Tracker.py` |
+| 10 | 📟 Daily Habit Tracker | Record Your Habits | `Daily_Habit_Tracker.py` |
 ---
 
 ## 🚀 How to Run
