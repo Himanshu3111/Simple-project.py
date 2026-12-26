@@ -22,6 +22,7 @@ A collection of small and useful Python programs for daily tasks. These projects
 | 8 | 🔤 Word Counter | Counts words in a text | `Word_Counter.py` |
 | 9 | 📃 Attendance Tracker | Record Your Attendance | `Attendance_Tracker.py` |
 | 10 | 📟 Daily Habit Tracker | Record Your Habits | `Daily_Habit_Tracker.py` |
+| 11 | 🧪 Typing Speed Tester | Help to increase typing speed | `Typing_Speed_Tester.py` |
 ---
 
 ## 🚀 How to Run
